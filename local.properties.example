@@ -1,0 +1,17 @@
+# Скопируй этот файл как local.properties и заполни ключи
+# local.properties добавлен в .gitignore — ключи не попадут в репозиторий
+
+# Пункт 1: AppMetrica — получить на appmetrica.yandex.ru
+appmetrica_api_key=ВАШ_КЛЮЧ_APPMETRICA
+
+# Пункт 2: VK App ID — зарегистрировать на dev.vk.com
+vk_app_id=ВАШ_VK_APP_ID
+
+# Пункт 2: Yandex Client ID — зарегистрировать на oauth.yandex.ru
+yandex_client_id=ВАШ_YANDEX_CLIENT_ID
+
+# Пункт 3: Yandex MapKit — получить на developer.tech.yandex.ru
+mapkit_api_key=ВАШ_MAPKIT_KEY
+
+# SDK для Android (стандартная)
+sdk.dir=C\:\\Users\\username\\AppData\\Local\\Android\\Sdk

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Значения по умолчанию для Firebase Remote Config.
+    Используются когда нет сети или до первой загрузки с сервера.
+    В консоли Firebase: Remote Config → Create configuration
+-->
+<defaultsMap>
+    <!-- Текст приветственного баннера на главном экране -->
+    <entry>
+        <key>welcome_banner_text</key>
+        <value>Добро пожаловать в ShowTrack!</value>
+    </entry>
+    <!-- Флаг включения экспериментального раздела "Топ недели" -->
+    <entry>
+        <key>is_top_week_enabled</key>
+        <value>false</value>
+    </entry>
+    <!-- Максимальное количество сериалов на странице -->
+    <entry>
+        <key>max_shows_per_page</key>
+        <value>20</value>
+    </entry>
+</defaultsMap>

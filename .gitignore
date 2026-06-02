@@ -1,0 +1,10 @@
+# Project exclude paths
+/.gradle/
+/app/build/
+/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/
+/core/build/
+/data/build/
+/data/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/
+/domain/build/
+/presentation/build/
+/presentation/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/
